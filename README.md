@@ -190,6 +190,6 @@ Shaik Mohamed Faizal
 
 **Focus Areas:** Desktop Support | IT Support | Networking | CCNA | System Administration
 
-**GitHub:** [Add your GitHub profile link]
+**GitHub:** [https://github.com/shaikmohamedfaizalm]
 
-**LinkedIn:** [Add your LinkedIn profile link]
+**LinkedIn:** [https://www.linkedin.com/in/shaik-mohamed-faizal-m-3a6199294?utm_source=share_via&utm_content=profile&utm_medium=member_android]
